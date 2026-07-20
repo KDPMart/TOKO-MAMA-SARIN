@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Logo Toko Mama Sarin">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17a8f5"/>
+      <stop offset="0.55" stop-color="#1263e6"/>
+      <stop offset="1" stop-color="#0b2b70"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dff5ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#ffffff"/>
+  <g transform="translate(56 54)">
+    <rect x="72" y="12" width="256" height="76" rx="14" fill="#fff" stroke="url(#g1)" stroke-width="10"/>
+    <rect x="48" y="42" width="34" height="72" rx="7" fill="#0b3b9e"/>
+    <rect x="318" y="42" width="34" height="72" rx="7" fill="#0b3b9e"/>
+    <text x="200" y="66" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="900" fill="url(#g1)" letter-spacing="-5">MS</text>
+    <rect x="88" y="47" width="40" height="9" rx="2" fill="#12a6ec"/>
+    <rect x="88" y="68" width="40" height="9" rx="2" fill="#12a6ec"/>
+    <rect x="272" y="47" width="40" height="9" rx="2" fill="#12a6ec"/>
+    <rect x="272" y="68" width="40" height="9" rx="2" fill="#12a6ec"/>
+
+    <path d="M30 112h340l28 75c-2 25-42 28-48 3-6 24-45 24-51 0-6 24-45 24-51 0-7 25-47 25-54 0-6 24-45 24-51 0-6 24-45 24-51 0-6 25-46 22-48-3z" fill="url(#g1)"/>
+    <path d="M83 112h51l-10 78c-6 24-45 24-51 0zM187 112h51v78c-7 25-47 25-54 0zM291 112h51l20 78c-6 25-46 22-48-3z" fill="#ffffff" opacity=".96"/>
+    <rect x="56" y="186" width="314" height="196" rx="8" fill="#0b2b70"/>
+    <rect x="70" y="204" width="94" height="150" rx="3" fill="#ffffff"/>
+    <rect x="236" y="204" width="120" height="150" rx="3" fill="#ffffff"/>
+    <rect x="170" y="198" width="62" height="166" fill="url(#glass)" stroke="#1263e6" stroke-width="5"/>
+    <rect x="230" y="198" width="62" height="166" fill="url(#glass)" stroke="#1263e6" stroke-width="5"/>
+    <path d="M184 216l33 70M244 216l33 70" stroke="#fff" stroke-width="9" opacity=".7"/>
+    <rect x="220" y="274" width="8" height="30" rx="4" fill="#0b2b70"/>
+    <rect x="237" y="274" width="8" height="30" rx="4" fill="#0b2b70"/>
+    <g fill="#1263e6">
+      <rect x="86" y="250" width="62" height="8" rx="2"/>
+      <rect x="86" y="309" width="62" height="8" rx="2"/>
+      <rect x="95" y="225" width="16" height="24" rx="3"/>
+      <rect x="119" y="214" width="18" height="35" rx="4"/>
+      <rect x="93" y="282" width="24" height="27" rx="3"/>
+      <rect x="124" y="289" width="24" height="20" rx="3"/>
+      <rect x="262" y="245" width="76" height="8" rx="2"/>
+      <rect x="267" y="222" width="28" height="22" rx="3"/>
+      <rect x="304" y="214" width="18" height="30" rx="4"/>
+      <rect x="328" y="225" width="18" height="19" rx="3"/>
+      <rect x="266" y="286" width="74" height="42" rx="5"/>
+    </g>
+    <path d="M277 297h52M277 312h52M292 286v42M314 286v42" stroke="#bfeeff" stroke-width="5" opacity=".85"/>
+    <rect x="42" y="366" width="342" height="18" rx="5" fill="#0b3b9e"/>
+  </g>
+</svg>

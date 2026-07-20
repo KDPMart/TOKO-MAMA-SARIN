@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Toko Mama Sarin</title>
+  <style>
+    html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#f4f7fb;font-family:Arial,sans-serif}
+    iframe{width:100%;height:100vh;border:0;display:block;background:#fff}
+    .setup{min-height:100vh;display:grid;place-items:center;padding:24px;color:#0f172a}.card{max-width:720px;background:white;border:1px solid #e2e8f0;border-radius:24px;padding:26px;box-shadow:0 20px 55px rgba(15,23,42,.08)}code{background:#f1f5f9;padding:3px 6px;border-radius:8px}
+  </style>
+</head>
+<body>
+  <!-- Ganti URL_WEB_APP_APPS_SCRIPT dengan URL deployment Apps Script versi /exec -->
+  <iframe id="appFrame" src="https://script.google.com/macros/s/AKfycbwKTwyedj58-K_ZtvgufUQhsn9_AfBjZyWvp7vVxefgwXz1ZGrNC5ZpAIBTm2tu1JZ3/exec" allowfullscreen></iframe>
+
+  <script>
+    const url = document.getElementById('appFrame').getAttribute('src');
+    if (!url || url === 'URL_WEB_APP_APPS_SCRIPT') {
+      document.body.innerHTML = '<div class="setup"><div class="card"><h1>Toko Mama Sarin</h1><p>Ganti <code>URL_WEB_APP_APPS_SCRIPT</code> di file ini dengan URL Web App Apps Script yang sudah dideploy.</p><p>Pastikan file <code>Code.gs</code> memakai <code>setXFrameOptionsMode(HtmlService.XFrameOptionsMode.ALLOWALL)</code>.</p></div></div>';
+    }
+  </script>
+</body>
+</html>
